@@ -1,0 +1,41 @@
+# Private data and environment variables
+.env
+*.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Browser Profiles (Sensitive session data)
+linkedin_chrome_profile/
+secure_playwright_profile/
+*.pma
+DevToolsActivePort
+First Run
+Local State
+Variations
+component_crx_cache/
+
+# Data and Logs
+logs/
+data/
+germany_koc_analysis/
+almanya_mezun_filtresi/
+*.json
+*.html
+*.xlsx
+*.csv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
